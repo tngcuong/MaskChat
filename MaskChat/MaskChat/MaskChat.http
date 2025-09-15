@@ -1,0 +1,6 @@
+@MaskChat_HostAddress = http://localhost:5265
+
+GET {{MaskChat_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

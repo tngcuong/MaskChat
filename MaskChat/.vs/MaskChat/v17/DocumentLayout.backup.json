@@ -1,0 +1,582 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dev\\BE\\C#\\MaskChat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\application\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\application\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\application\\attribute\\protectedattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\application\\attribute\\protectedattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\application\\shared\\constant\\respcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\application\\shared\\constant\\respcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\application\\shared\\constant\\errorresp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\application\\shared\\constant\\errorresp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\application\\core\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\application\\core\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\application\\shared\\enum\\payload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\application\\shared\\enum\\payload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\application\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\application\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\application\\shared\\constant\\jwtconst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\application\\shared\\constant\\jwtconst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\application\\dtos\\user\\userquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\application\\dtos\\user\\userquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\infrastructure\\infrastructure\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\infrastructure\\infrastructure\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\application\\dtos\\pagination\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\application\\dtos\\pagination\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\infrastructure\\database\\maskchatdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\infrastructure\\database\\maskchatdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\maskchat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\maskchat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\maskchat.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\maskchat.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\domain\\useravatar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\domain\\useravatar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911151804_create_db5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MaskChat\\Migrations\\20250911151804_create_db5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\domain\\reactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\domain\\reactiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\domain\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\domain\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\domain\\photoreact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\domain\\photoreact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911151450_create_db4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MaskChat\\Migrations\\20250911151450_create_db4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911151252_create_db3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MaskChat\\Migrations\\20250911151252_create_db3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911145306_create_db2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MaskChat\\Migrations\\20250911145306_create_db2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911145145_create_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MaskChat\\Migrations\\20250911145145_create_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911144119_update_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MaskChat\\Migrations\\20250911144119_update_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\domain\\swipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\domain\\swipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\domain\\roomrolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\domain\\roomrolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\domain\\roomrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\domain\\roomrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\domain\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\domain\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\src\\domain\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\src\\domain\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|d:\\dev\\be\\c#\\maskchat\\maskchat\\migrations\\20250911151851_create_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9ED9135-8AA0-466F-90BE-B55F30EAE4BE}|MaskChat\\MaskChat.csproj|solutionrelative:maskchat\\migrations\\20250911151851_create_db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Swipe.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\Swipe.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Domain\\Swipe.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\Swipe.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Domain\\Swipe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:37:24.456Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RespCode.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Shared\\Constant\\RespCode.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Application\\Shared\\Constant\\RespCode.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Shared\\Constant\\RespCode.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Application\\Shared\\Constant\\RespCode.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:28:57.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ErrorResp.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Shared\\Constant\\ErrorResp.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Application\\Shared\\Constant\\ErrorResp.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Shared\\Constant\\ErrorResp.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Application\\Shared\\Constant\\ErrorResp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:27:53.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProtectedAttribute.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Attribute\\ProtectedAttribute.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Application\\Attribute\\ProtectedAttribute.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Attribute\\ProtectedAttribute.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Application\\Attribute\\ProtectedAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:43:51.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Core\\JwtService.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Application\\Core\\JwtService.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Core\\JwtService.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Application\\Core\\JwtService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:17:29.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Payload.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Shared\\Enum\\Payload.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Application\\Shared\\Enum\\Payload.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Shared\\Enum\\Payload.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Application\\Shared\\Enum\\Payload.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:05:01.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Services\\BaseService.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Application\\Services\\BaseService.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Services\\BaseService.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Application\\Services\\BaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T15:03:29.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JwtConst.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Shared\\Constant\\JwtConst.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Application\\Shared\\Constant\\JwtConst.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Shared\\Constant\\JwtConst.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Application\\Shared\\Constant\\JwtConst.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T14:55:41.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserQuery.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\DTOs\\User\\UserQuery.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Application\\DTOs\\User\\UserQuery.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\DTOs\\User\\UserQuery.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Application\\DTOs\\User\\UserQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T14:24:25.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Infrastructure\\Infrastructure\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Infrastructure\\Infrastructure\\Repository\\UserRepository.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Infrastructure\\Infrastructure\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Infrastructure\\Infrastructure\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T14:19:47.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\appsettings.json",
+              "RelativeDocumentMoniker": "MaskChat\\appsettings.json",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\appsettings.json",
+              "RelativeToolTip": "MaskChat\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-11T16:23:15.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Application\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Application\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T16:59:24.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Application\\Services\\AuthService.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:01:23.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Pagination.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\DTOs\\Pagination\\Pagination.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Application\\DTOs\\Pagination\\Pagination.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Application\\DTOs\\Pagination\\Pagination.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Application\\DTOs\\Pagination\\Pagination.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T14:23:08.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MaskChat.csproj",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\MaskChat.csproj",
+              "RelativeDocumentMoniker": "MaskChat\\MaskChat.csproj",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\MaskChat.csproj",
+              "RelativeToolTip": "MaskChat\\MaskChat.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-11T16:13:27.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MaskChat\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MaskChat\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-11T16:08:33.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Program.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Program.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Program.cs",
+              "RelativeToolTip": "MaskChat\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAewBUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T16:08:23.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MaskChat.http",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\MaskChat.http",
+              "RelativeDocumentMoniker": "MaskChat\\MaskChat.http",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\MaskChat.http",
+              "RelativeToolTip": "MaskChat\\MaskChat.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-11T16:08:27.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20250911151851_create_db.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911151851_create_db.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Migrations\\20250911151851_create_db.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911151851_create_db.cs",
+              "RelativeToolTip": "MaskChat\\Migrations\\20250911151851_create_db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T15:18:51.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Dockerfile",
+              "RelativeDocumentMoniker": "MaskChat\\Dockerfile",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Dockerfile",
+              "RelativeToolTip": "MaskChat\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-11T16:25:57.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserAvatar.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\UserAvatar.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Domain\\UserAvatar.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\UserAvatar.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Domain\\UserAvatar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T15:18:30.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MaskChatDbContext.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Infrastructure\\Database\\MaskChatDbContext.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Infrastructure\\Database\\MaskChatDbContext.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Infrastructure\\Database\\MaskChatDbContext.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Infrastructure\\Database\\MaskChatDbContext.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAkwN0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T08:58:25.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250911151804_create_db5.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911151804_create_db5.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Migrations\\20250911151804_create_db5.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911151804_create_db5.cs",
+              "RelativeToolTip": "MaskChat\\Migrations\\20250911151804_create_db5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T15:18:04.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20250911151450_create_db4.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911151450_create_db4.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Migrations\\20250911151450_create_db4.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911151450_create_db4.cs",
+              "RelativeToolTip": "MaskChat\\Migrations\\20250911151450_create_db4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T15:14:51.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20250911151252_create_db3.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911151252_create_db3.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Migrations\\20250911151252_create_db3.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911151252_create_db3.cs",
+              "RelativeToolTip": "MaskChat\\Migrations\\20250911151252_create_db3.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T15:12:52.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20250911145306_create_db2.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911145306_create_db2.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Migrations\\20250911145306_create_db2.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911145306_create_db2.cs",
+              "RelativeToolTip": "MaskChat\\Migrations\\20250911145306_create_db2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T14:53:06.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20250911145145_create_db.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911145145_create_db.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Migrations\\20250911145145_create_db.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911145145_create_db.cs",
+              "RelativeToolTip": "MaskChat\\Migrations\\20250911145145_create_db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T14:51:45.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PhotoReact.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\PhotoReact.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Domain\\PhotoReact.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\PhotoReact.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Domain\\PhotoReact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:37:12.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Account.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\Account.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Domain\\Account.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\Account.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Domain\\Account.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAswBoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T15:20:53.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ReactionType.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\ReactionType.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Domain\\ReactionType.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\ReactionType.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Domain\\ReactionType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:37:47.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20250911144119_update_db.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911144119_update_db.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Migrations\\20250911144119_update_db.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Migrations\\20250911144119_update_db.cs",
+              "RelativeToolTip": "MaskChat\\Migrations\\20250911144119_update_db.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAgwKYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T14:41:19.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\Role.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Domain\\Role.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\Role.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Domain\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:45:13.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RolePermission.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\RolePermission.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Domain\\RolePermission.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\RolePermission.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Domain\\RolePermission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T15:24:02.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RoomRole.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\RoomRole.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Domain\\RoomRole.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\RoomRole.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Domain\\RoomRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:38:24.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RoomRolePermission.cs",
+              "DocumentMoniker": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\RoomRolePermission.cs",
+              "RelativeDocumentMoniker": "MaskChat\\Src\\Domain\\RoomRolePermission.cs",
+              "ToolTip": "D:\\dev\\BE\\C#\\MaskChat\\MaskChat\\Src\\Domain\\RoomRolePermission.cs",
+              "RelativeToolTip": "MaskChat\\Src\\Domain\\RoomRolePermission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:11:12.537Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
